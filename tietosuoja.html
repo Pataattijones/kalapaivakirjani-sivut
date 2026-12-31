@@ -23,10 +23,11 @@
 
 <h3>3.2 Tili ja turnaukset (valinnainen)</h3>
 <p>Turnauksiin osallistuminen vaatii nimimerkin. Palvelimelle tallennetaan nimimerkki, satunnainen kirjautumistunniste, jota ei säilytetä luettavassa muodossa (vain sen salattu muoto), turnausjäsenyydet sekä turnaukseen ilmoitetut kalat: laji, pituus tai paino, saaliin aika ja kuva. Muut saman turnauksen jäsenet näkevät nimimerkkisi, tuloksesi ja ilmoittamasi kalat kuvineen. Kuvat koodataan uudelleen, kun ne näytetään muille, jolloin kuvan piilotiedot (mm. EXIF-sijainti) eivät välity.</p>
+<p>Turnauksia voi käyttää myös selaimessa. Selain tallentaa kirjautumistunnisteen laitteelle, ja käsiteltävät tiedot (nimimerkki, saaliit, kuvat, valinnainen sähköposti) ovat samat kuin sovelluksessa.<p>
 <p>Jos yhdistät tiliisi sähköpostiosoitteen (valinnainen, kirjautumista varten uudella puhelimella), palvelin tallentaa vain osoitteen salatun tiivisteen (HMAC), <strong>ei itse osoitetta</strong>. Osoite käsitellään vain vahvistuskoodin lähettämiseksi. Koodi on voimassa 10 minuuttia, ja siitäkin tallennetaan vain tiiviste. Voit poistaa yhdistyksen milloin tahansa sovelluksessa.</p>
 
 <h3>3.3 Saaliin jakaminen kartalle (valinnainen)</h3>
-<p>Voit jakaa yksittäisen saaliin valitsemallasi näkyvyydellä (vain turnaus). Palvelimelle tallennetaan laji, pituus, paino, aika, kuva ja <strong>sijainti pyöristettynä</strong> valitsemaasi tarkkuuteen (oletus 500 m). Viehe tai syötti tallennetaan ja näytetään muille <strong>vain, jos valitset sen erikseen</strong> (oletuksena se pysyy vain sinulla). Tarkka sijainti tallennetaan vain, jos valitset sen erikseen. Palvelin pyöristää sijainnin uudelleen myös itse. Kartan lämpökartta näyttää turnauskavereiden kalat ruutuina, joiden sijainti on pyöristetty. Voit perua jakamisen milloin tahansa, jolloin tiedot poistetaan.</p>
+<p>Voit jakaa yksittäisen saaliin valitsemallasi näkyvyydellä (vain turnaus tai kaikki). Palvelimelle tallennetaan laji, pituus, paino, aika, kuva ja <strong>sijainti pyöristettynä</strong> valitsemaasi tarkkuuteen (oletus 500 m). Viehe tai syötti tallennetaan ja näytetään muille <strong>vain, jos valitset sen erikseen</strong> (oletuksena se pysyy vain sinulla). Tarkka sijainti tallennetaan vain, jos valitset sen erikseen. Palvelin pyöristää sijainnin uudelleen myös itse. Voit perua jakamisen milloin tahansa, jolloin tiedot poistetaan.</p>
 
 <h3>3.4 Ilmoitukset</h3>
 <p>Virheilmoitukseen tallennetaan kirjoittamasi teksti, sovelluksen versiotiedot ja, jos olet kirjautunut, tunnisteesi. Sopimattoman sisällön ilmoitukseen tallennetaan ilmoituksesi, kohde ja tunnisteesi. Ilmoitukset välitetään sovelluksen ylläpitäjälle myös sähköpostitse, jotta ne tulevat käsiteltyä. Jos kirjaat kalalajin, jolle sovelluksessa ei ole omaa kalakuvaa, sovellus lähettää ylläpitäjälle lajin nimen (ei muita tietoja), jotta kuva voidaan lisätä.</p>
@@ -75,7 +76,7 @@
 
 <hr>
 <h1 id="en">Privacy policy (English)</h1>
-<p><em>Kalapäiväkirjani · updated 26 Dec 2026</em></p>
+<p><em>Kalapäiväkirjani · updated 19 Dec 2026</em></p>
 <h2>Controller</h2>
 <p>Topias S. · <a href="mailto:kalapaivakirjani@gmail.com">kalapaivakirjani@gmail.com</a></p>
 <h2>Summary</h2>
@@ -87,7 +88,7 @@
 <h2>Data we process</h2>
 <ul>
 <li><strong>On device only:</strong> catches (species, length, weight, bait or lure, notes, time), photos, location if you allow it, weather diary, settings.</li>
-<li><strong>Account and tournaments (optional):</strong> nickname; a random sign-in token (stored only in scrambled, unreadable form); tournament memberships; entries (species, length/weight, time, photo). Other members of the same tournament can see your nickname, results and entries including photos. Photos are re-encoded before being shown to others so metadata such as EXIF location is not passed on.</li>
+<li><strong>Account and tournaments (optional):</strong> nickname; a random sign-in token (stored only in scrambled, unreadable form); tournament memberships; entries (species, length/weight, time, photo). Other members of the same tournament can see your nickname, results and entries including photos. Photos are re-encoded before being shown to others so metadata such as EXIF location is not passed on. Tournaments can also be used in a browser. The browser stores a sign-in token on the device, and the data processed (nickname, catches, photos, optional email) is the same as in the app.</li>
 <li><strong>Email sign-in (optional):</strong> if you link an email address to your account, the server stores only a scrambled, irreversible form of the address (a keyed hash), <strong>not the address itself</strong>. The address is processed only to send a verification code, which is valid for 10 minutes and also stored only in scrambled form. You can unlink at any time in the app.</li>
 <li><strong>Map sharing (optional):</strong> species, length, weight, time, photo and a <strong>rounded location</strong> (default 500 m). Your bait or lure is stored and shown to others <strong>only if you choose to show it</strong> (it stays private by default). Exact location is stored only if you choose that explicitly. You can unshare at any time, which deletes the data.</li>
 <li><strong>Reports:</strong> bug report text, app version info and, if signed in, your account ID; content reports with target and account ID.</li>
