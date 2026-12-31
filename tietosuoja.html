@@ -2,7 +2,7 @@
 <html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tietosuojaseloste – Kalapäiväkirjani</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Tietosuojaseloste</h1><p>Kalapäiväkirjani · päivitetty 19.12.2026</p></header>
+<header><h1>Tietosuojaseloste</h1><p>Kalapäiväkirjani · päivitetty 31.12.2026</p></header>
 <main>
 <p class="lang"><a href="#en">English ↓</a></p>
 <nav><a href="index.html">Etusivu</a><a href="poista-tili.html">Tilin ja tietojen poisto</a></nav>
@@ -23,7 +23,8 @@
 
 <h3>3.2 Tili ja turnaukset (valinnainen)</h3>
 <p>Turnauksiin osallistuminen vaatii nimimerkin. Palvelimelle tallennetaan nimimerkki, satunnainen kirjautumistunniste, jota ei säilytetä luettavassa muodossa (vain sen salattu muoto), turnausjäsenyydet sekä turnaukseen ilmoitetut kalat: laji, pituus tai paino, saaliin aika ja kuva. Muut saman turnauksen jäsenet näkevät nimimerkkisi, tuloksesi ja ilmoittamasi kalat kuvineen. Kuvat koodataan uudelleen, kun ne näytetään muille, jolloin kuvan piilotiedot (mm. EXIF-sijainti) eivät välity.</p>
-<p>Turnauksia voi käyttää myös selaimessa. Selain tallentaa kirjautumistunnisteen laitteelle, ja käsiteltävät tiedot (nimimerkki, saaliit, kuvat, valinnainen sähköposti) ovat samat kuin sovelluksessa.<p>
+<p>Turnauksen jäsenet näkevät myös toistensa antamat emoji-reaktiot kaloihin. Reaktio liittyy nimimerkkiin. Jos otat käyttöön kalassa-tilan, turnauksen jäsenet näkevät, että olet kalassa. Tila on oletuksena pois päältä ja vanhenee itsestään 14 tunnissa. Turnauksen luoja voi lisätä turnaukselle palkinnon tekstin ja kuvan, jotka näkyvät turnauksen jäsenille.</p>
+<p>Turnauksiin voi osallistua myös selaimella osoitteessa <a href="https://raspberrypi.tail7aa937.ts.net/web/">raspberrypi.tail7aa937.ts.net/web/</a>. Selain tallentaa vain kirjautumistunnisteen. Kalakuvat käsitellään selaimessa ja lähetetään palvelimelle samoin kuin sovelluksesta. Tilin poistaminen poistaa myös käyttäjän reaktiot ja saaliit.</p>
 <p>Jos yhdistät tiliisi sähköpostiosoitteen (valinnainen, kirjautumista varten uudella puhelimella), palvelin tallentaa vain osoitteen salatun tiivisteen (HMAC), <strong>ei itse osoitetta</strong>. Osoite käsitellään vain vahvistuskoodin lähettämiseksi. Koodi on voimassa 10 minuuttia, ja siitäkin tallennetaan vain tiiviste. Voit poistaa yhdistyksen milloin tahansa sovelluksessa.</p>
 
 <h3>3.3 Saaliin jakaminen kartalle (valinnainen)</h3>
@@ -50,6 +51,7 @@
 <tr><td>Karttapalvelin (OpenStreetMap)</td><td>IP-osoite ja katsottu karttalaatta-alue</td><td>Taustakartan näyttäminen</td></tr>
 <tr><td>Tailscale</td><td>Salattu verkkoliikenne välitetään heidän infrastruktuurinsa kautta</td><td>Palvelimen internet-yhteys</td></tr>
 <tr><td>Google Play</td><td>Sovelluksen jakelu ja päivitykset</td><td>Jakelu</td></tr>
+<tr><td>GitHub (GitHub Pages)</td><td>IP-osoite, kun sovellus hakee palvelimen osoitteen ja kun avaat tämän sivun</td><td>Palvelimen osoitteen ja tämän selosteen jakelu</td></tr>
 <tr><td>Google (Gmail-sähköpostipalvelu)</td><td>Sähköpostiosoitteesi ja vahvistuskoodi viestissä, vain jos käytät sähköpostikirjautumista</td><td>Vahvistuskoodin lähettäminen</td></tr>
 </table>
 <p>Kalastusrajoitustiedot haetaan maa- ja metsätalousministeriön avoimesta rajapinnasta (lisenssi CC BY 4.0) palvelimemme kautta. Rajoituskartan katselu paljastaa palvelimellemme IP-osoitteesi ja katsotun alueen. Tietoja ei luovuteta muille tai käytetä markkinointiin.</p>
@@ -76,7 +78,7 @@
 
 <hr>
 <h1 id="en">Privacy policy (English)</h1>
-<p><em>Kalapäiväkirjani · updated 19 Dec 2026</em></p>
+<p><em>Kalapäiväkirjani · updated 31 Dec 2026</em></p>
 <h2>Controller</h2>
 <p>Topias S. · <a href="mailto:kalapaivakirjani@gmail.com">kalapaivakirjani@gmail.com</a></p>
 <h2>Summary</h2>
@@ -88,7 +90,9 @@
 <h2>Data we process</h2>
 <ul>
 <li><strong>On device only:</strong> catches (species, length, weight, bait or lure, notes, time), photos, location if you allow it, weather diary, settings.</li>
-<li><strong>Account and tournaments (optional):</strong> nickname; a random sign-in token (stored only in scrambled, unreadable form); tournament memberships; entries (species, length/weight, time, photo). Other members of the same tournament can see your nickname, results and entries including photos. Photos are re-encoded before being shown to others so metadata such as EXIF location is not passed on. Tournaments can also be used in a browser. The browser stores a sign-in token on the device, and the data processed (nickname, catches, photos, optional email) is the same as in the app.</li>
+<li><strong>Account and tournaments (optional):</strong> nickname; a random sign-in token (stored only in scrambled, unreadable form); tournament memberships; entries (species, length/weight, time, photo). Other members of the same tournament can see your nickname, results and entries including photos. Photos are re-encoded before being shown to others so metadata such as EXIF location is not passed on.</li>
+<li><strong>Reactions, fishing status and prizes:</strong> tournament members can see each other's emoji reactions to catches, which are linked to the nickname. If you turn on the fishing status, other members can see that you are fishing; it is off by default and expires on its own after 14 hours. A tournament creator can add a prize text and photo, which are visible to the tournament's members.</li>
+<li><strong>Web browser version:</strong> tournaments can also be joined in a web browser at <a href="https://raspberrypi.tail7aa937.ts.net/web/">raspberrypi.tail7aa937.ts.net/web/</a>. The browser stores only a sign-in token. Photos are processed in the browser and uploaded to the server in the same way as from the app. Deleting an account also deletes the user's reactions and catches.</li>
 <li><strong>Email sign-in (optional):</strong> if you link an email address to your account, the server stores only a scrambled, irreversible form of the address (a keyed hash), <strong>not the address itself</strong>. The address is processed only to send a verification code, which is valid for 10 minutes and also stored only in scrambled form. You can unlink at any time in the app.</li>
 <li><strong>Map sharing (optional):</strong> species, length, weight, time, photo and a <strong>rounded location</strong> (default 500 m). Your bait or lure is stored and shown to others <strong>only if you choose to show it</strong> (it stays private by default). Exact location is stored only if you choose that explicitly. You can unshare at any time, which deletes the data.</li>
 <li><strong>Reports:</strong> bug report text, app version info and, if signed in, your account ID; content reports with target and account ID.</li>
@@ -100,6 +104,7 @@
 <li>Map tile server (OpenStreetMap): your IP address and the viewed map area.</li>
 <li>Tailscale: relays encrypted traffic to our server.</li>
 <li>Google Play: app distribution.</li>
+<li>GitHub (GitHub Pages): your IP address when the app fetches the server address and when you open this page.</li>
 <li>Google (Gmail email service): your email address and the verification code in the message, only if you use email sign-in.</li>
 <li>Fishing restriction data comes from the open API of the Finnish Ministry of Agriculture and Forestry (CC BY 4.0), fetched through our server.</li>
 </ul>
